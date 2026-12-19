@@ -16,7 +16,7 @@ Voice over direkam sendiri, lalu waktu tiap shot dan subtitle disesuaikan otomat
 Butuh Python 3.9+, ffmpeg, dan font Anton + DM Sans (gratis di Google Fonts).
 
 ```bash
-git clone https://github.com/NAMA-KAMU/konten-narasi-visual.git
+git clone https://github.com/leosandikayusuf-sudo/konten-narasi-visual.git
 cd konten-narasi-visual
 pip install -r requirements.txt
 playwright install chromium
