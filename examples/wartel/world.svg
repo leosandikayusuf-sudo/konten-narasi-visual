@@ -1,0 +1,97 @@
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121a3d"/><stop offset=".7" stop-color="#1d2750"/><stop offset="1" stop-color="#2b2f5e"/></linearGradient>
+ <linearGradient id="gnd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2f55"/><stop offset="1" stop-color="#0e1124"/></linearGradient>
+ <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd27a" stop-opacity=".75"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+ <radialGradient id="moonglow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f3e8bd" stop-opacity=".35"/><stop offset="1" stop-color="#f3e8bd" stop-opacity="0"/></radialGradient>
+ <radialGradient id="fogg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#6f6aa8" stop-opacity=".38"/><stop offset="1" stop-color="#6f6aa8" stop-opacity="0"/></radialGradient>
+ <linearGradient id="inlit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe19a"/><stop offset="1" stop-color="#f2a640"/></linearGradient>
+ <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff3c4" stop-opacity=".55"/><stop offset="1" stop-color="#fff3c4" stop-opacity=".05"/></linearGradient>
+</defs>
+<rect x="-600" y="-400" width="1920" height="1500" fill="url(#sky)"/>
+ <g id="stars"></g>
+ <circle id="moonglow" cx="560" cy="230" r="190" fill="url(#moonglow)"/>
+ <g id="moon" stroke="#0e1020" stroke-width="4"><circle cx="560" cy="230" r="62" fill="#f1e6b8"/><circle cx="540" cy="215" r="10" fill="#d9cc9a" stroke="none"/><circle cx="578" cy="250" r="14" fill="#d9cc9a" stroke="none"/><circle cx="582" cy="205" r="6" fill="#d9cc9a" stroke="none"/></g>
+ <!-- far houses -->
+ <g fill="#171c3a" stroke="#0e1020" stroke-width="4">
+  <path d="M-40 930 V780 L40 730 L120 780 V930Z"/>
+  <path d="M520 930 V800 L610 745 L700 800 V930Z"/>
+  <path d="M640 930 V840 L720 800 L800 840 V930Z"/>
+ </g>
+ <!-- trees -->
+ <g stroke="#0b0d1c" stroke-width="10" stroke-linecap="round" fill="none">
+  <path d="M70 940 V560 M70 700 L20 640 M70 640 L120 570 M70 590 L40 520 M70 760 L125 700"/>
+  <path d="M660 940 V520 M660 680 L710 610 M660 620 L610 550 M660 570 L690 490 M660 760 L605 700"/>
+ </g>
+ <rect x="-600" y="930" width="1920" height="700" fill="url(#gnd)"/>
+ <path d="M-600 930 H1320" stroke="#0e1020" stroke-width="5"/>
+ <!-- fence segments -->
+ <g id="fence" fill="#2b2f55" stroke="#0e1020" stroke-width="4"></g>
+ <!-- booth light spill -->
+ <ellipse id="spill" cx="360" cy="950" rx="260" ry="60" fill="url(#glow)" opacity="0"/>
+ <!-- booth -->
+ <g id="booth" stroke="#0e1020" stroke-width="5" stroke-linejoin="round">
+  <ellipse cx="360" cy="935" rx="130" ry="14" fill="#0b0d1c" stroke="none" opacity=".6"/>
+  <!-- sign -->
+  <rect x="285" y="408" width="150" height="64" rx="6" fill="#222a4a"/>
+  <rect id="signlit" x="291" y="414" width="138" height="52" rx="3" fill="#ffd27a" opacity="0"/>
+  <text id="signtxt" x="360" y="455" text-anchor="middle" font-family="Anton" font-size="40" fill="#2f3a63" stroke="none" letter-spacing="3">WARTEL</text>
+  <!-- interior -->
+  <rect x="272" y="515" width="176" height="410" fill="#0a0e20" stroke="none"/>
+  <rect id="inlit1" x="272" y="515" width="176" height="410" fill="url(#inlit)" opacity="0" stroke="none"/>
+  <g id="interior">
+   <rect x="272" y="800" width="176" height="125" fill="#000" opacity=".12" stroke="none"/>
+   <!-- phone unit -->
+   <g id="phone">
+    <rect x="372" y="640" width="62" height="100" rx="8" fill="#3a4a6e"/>
+    <rect x="382" y="652" width="42" height="22" rx="3" fill="#aab6d4"/>
+    <rect x="388" y="684" width="30" height="8" rx="2" fill="#1b2340"/>
+    <rect x="384" y="700" width="34" height="28" rx="3" fill="#252f50"/>
+    <circle cx="396" cy="714" r="4" fill="#8e9bbd" stroke="none"/><circle cx="408" cy="714" r="4" fill="#8e9bbd" stroke="none"/>
+    <g id="waves" fill="none" stroke="#fff3c4" stroke-width="4" opacity="0">
+      <path d="M345 700 q-14 -20 0 -40"/><path d="M330 710 q-24 -30 0 -60"/><path d="M315 720 q-34 -40 0 -80"/>
+    </g>
+    
+    <g id="handset"><path d="M364 724 Q348 772 392 744" fill="none" stroke="#14182e" stroke-width="4"/><rect x="356" y="650" width="16" height="74" rx="8" fill="#26304f"/><rect x="352" y="646" width="22" height="18" rx="7" fill="#26304f"/><rect x="352" y="710" width="22" height="18" rx="7" fill="#26304f"/></g>
+   </g>
+   <g id="shadowman" opacity="0" fill="#05060d" stroke="none">
+    <circle cx="322" cy="640" r="32"/><path d="M262 780 Q262 690 322 686 Q382 690 382 780 V925 H262Z"/>
+   </g>
+  </g>
+  <!-- left glass -->
+  <g id="glassL"><rect x="272" y="515" width="80" height="410" fill="#9fb4e0" opacity=".12" stroke="none"/>
+   <path d="M280 540 L345 900 M345 540 L280 900" stroke="#c9b27a" stroke-width="9" opacity=".85" fill="none"/>
+   <path d="M300 600 L318 640 L304 676 M318 640 L350 650" stroke="#e8f0ff" stroke-width="2" fill="none" opacity=".5"/>
+  </g>
+  <!-- door -->
+  <g id="door">
+   <rect x="352" y="515" width="96" height="410" fill="#9fb4e0" opacity=".12" stroke="none"/>
+   <rect x="352" y="515" width="96" height="410" fill="none"/>
+   <rect x="360" y="530" width="80" height="150" fill="none" stroke-width="3"/>
+   <rect x="360" y="700" width="80" height="200" fill="none" stroke-width="3"/>
+   <rect x="358" y="720" width="7" height="46" rx="3" fill="#c9b27a"/>
+   <path d="M410 545 L430 600" stroke="#e8f0ff" stroke-width="2" opacity=".5"/>
+  </g>
+  <!-- frame -->
+  <rect x="258" y="500" width="16" height="432" fill="#26304f"/>
+  <rect x="446" y="500" width="16" height="432" fill="#26304f"/>
+  <rect x="258" y="500" width="204" height="20" fill="#26304f"/>
+  <rect x="258" y="912" width="204" height="20" fill="#26304f"/>
+  <rect x="244" y="472" width="232" height="30" rx="4" fill="#323c63"/>
+ </g>
+ <!-- fog -->
+ <g id="fog"></g>
+ <!-- character -->
+ <g id="hero" stroke="#0e1020" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" opacity="0">
+  <g id="beamg" opacity="0"><path d="M262 852 L560 690 L560 940 L262 868Z" fill="url(#beam)" stroke="none"/></g>
+  <rect x="140" y="930" width="26" height="86" rx="10" fill="#1c2a55"/>
+  <rect x="176" y="930" width="26" height="86" rx="10" fill="#1c2a55"/>
+  <rect x="132" y="1004" width="40" height="16" rx="7" fill="#12162e"/><rect x="170" y="1004" width="40" height="16" rx="7" fill="#12162e"/>
+  <path d="M110 940 Q104 800 170 790 Q236 800 232 940Z" fill="#e8622c"/>
+  <path d="M122 800 Q96 880 118 905" fill="none"/>
+  <path d="M214 820 L262 858" stroke="#e8622c" stroke-width="30"/>
+  <path d="M214 820 L262 858" stroke="#0e1020" stroke-width="0"/>
+  <rect x="254" y="842" width="22" height="34" rx="5" fill="#2a2f45" transform="rotate(-12 265 858)"/>
+  <rect x="118" y="830" width="26" height="86" rx="12" fill="#e8622c"/>
+  <circle cx="170" cy="748" r="58" fill="#e8622c"/>
+ </g>
+ <g id="leaves"></g>

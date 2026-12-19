@@ -1,0 +1,21 @@
+
+ <defs>
+  <radialGradient id="fbg" cx=".5" cy=".55" r=".7"><stop offset="0" stop-color="#2b3265"/><stop offset="1" stop-color="#0b0e22"/></radialGradient>
+  <radialGradient id="flight" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff0b8" stop-opacity=".75"/><stop offset="1" stop-color="#fff0b8" stop-opacity="0"/></radialGradient>
+ </defs>
+ <g id="faceScene" opacity="0"><rect width="720" height="1280" fill="url(#fbg)"/><g id="fcam" stroke="#0e1020" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M30 1280 Q40 900 190 850 Q360 800 530 850 Q680 900 690 1280Z" fill="#e8622c"/>
+  <circle cx="360" cy="640" r="270" fill="#e8622c"/>
+  <ellipse cx="360" cy="650" rx="198" ry="214" fill="#6b3420"/>
+  <ellipse cx="360" cy="660" rx="178" ry="196" fill="#c5784b" stroke-width="4"/>
+  <ellipse id="fglow" cx="360" cy="820" rx="420" ry="360" fill="url(#flight)" stroke="none" opacity=".6"/>
+  <g id="ffeat">
+   <path id="brL" d="M268 590 L330 586" fill="none" stroke-width="9"/>
+   <path id="brR" d="M392 586 L454 590" fill="none" stroke-width="9"/>
+   <ellipse id="eyL" cx="296" cy="640" rx="20" ry="22" fill="#0e1020" stroke="none"/>
+   <ellipse id="eyR" cx="426" cy="640" rx="20" ry="22" fill="#0e1020" stroke="none"/>
+   <ellipse id="mouth" cx="361" cy="750" rx="30" ry="4" fill="#3a1a12" stroke-width="5"/>
+  </g>
+  <g id="fhand"><rect x="285" y="1010" width="150" height="190" rx="30" fill="#e8622c"/><rect x="330" y="905" width="64" height="150" rx="10" fill="#2a2f45"/><rect x="336" y="898" width="52" height="22" rx="6" fill="#fff0b8"/></g>
+ </g>
+</g>
